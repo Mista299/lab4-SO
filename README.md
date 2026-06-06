@@ -11,7 +11,7 @@
 | Nombre completo | Correo institucional | N° de documento |
 |---|---|---|
 | Michael Sriven Tabares Tobón | michael.tabares@udea.edu.co | 1036943803 |
-| Maria Fernanda Atencia Oliva | mariaf.atencia@udea.edu.co | — |
+| Maria Fernanda Atencia Oliva | mariaf.atencia@udea.edu.co | 1064980223 |
 
 ---
 
@@ -183,6 +183,9 @@ cd lab4
 ```
 
 ---
+## Video explicativo
+
+https://drive.google.com/file/d/1l82igyjB7EvN3uNDrXNWdnc-bun6lJaA/view?usp=sharing
 
 ## (f) Manifiesto de Transparencia — Uso de IA Generativa
 
@@ -193,4 +196,5 @@ En el desarrollo de esta práctica se utilizó **Claude (Anthropic)** como apoyo
 - **Redacción base de este README** (documentación, conclusiones y estructura).
 
 Todo el código fue revisado, compilado y ejecutado por los integrantes del grupo. Los tiempos de la tabla de resultados provienen de ejecuciones reales en la máquina del grupo.
+
 # lab4-SO
